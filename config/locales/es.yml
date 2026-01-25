@@ -1,0 +1,5 @@
+es:
+  hello: "Holaaaaa"
+  products:
+    index:
+      title: "Productos"
