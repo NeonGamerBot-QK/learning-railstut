@@ -65,5 +65,5 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "ruby-lsp", "~> 0.26.5", group: :development
+gem "ruby-lsp", "~> 0.26.6", group: :development
 gem "ruby-lsp-rails", "~> 0.4.8", group: :development
